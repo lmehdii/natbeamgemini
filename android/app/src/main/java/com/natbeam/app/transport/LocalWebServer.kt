@@ -279,7 +279,7 @@ class LocalWebServer(
             return
         }
         val contentLength = if (totalSize == 0L) 0L else (end - start + 1L)
-        val safeName = entry.fileName.replace(""", "_")
+        val safeName = entry.fileName.replace("\"", "_")
         val status = if (isPartial) "206 Partial Content" else "200 OK"
         val headers = buildString {
             append("HTTP/1.1 $status\r\n")
