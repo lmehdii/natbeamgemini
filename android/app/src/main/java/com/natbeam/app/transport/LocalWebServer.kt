@@ -284,7 +284,7 @@ class LocalWebServer(
         val headers = buildString {
             append("HTTP/1.1 $status\r\n")
             append("Content-Type: ${entry.mimeType}\r\n")
-            append("Content-Disposition: attachment; filename="$safeName"\r\n")
+            append("Content-Disposition: attachment; filename=\"$safeName\"\r\n")
             append("Accept-Ranges: bytes\r\n")
             append("Content-Length: $contentLength\r\n")
             if (isPartial) append("Content-Range: bytes $start-$end/$totalSize\r\n")
