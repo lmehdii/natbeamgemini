@@ -76,10 +76,10 @@ test('Android project ZIP is valid and includes LAN-first discovery, Hotspot loc
   }
 
   const workflow = strFromU8(files['.github/workflows/android-build.yml']);
-  assert.ok(workflow.includes('gradle/actions/setup-gradle@v4'));
+  assert.ok(workflow.includes('gradle/actions/setup-gradle@v5'));
   assert.ok(workflow.includes('gradle testDebugUnitTest'));
   assert.ok(workflow.includes('gradle assembleDebug'));
-  assert.ok(workflow.includes('actions/upload-artifact@v4'));
+  assert.ok(workflow.includes('actions/upload-artifact@v7'));
   assert.ok(workflow.includes('concurrency:'));
   assert.ok(workflow.includes('latest-debug'));
   assert.ok(workflow.includes('GITHUB_STEP_SUMMARY'));
